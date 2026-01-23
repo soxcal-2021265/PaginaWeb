@@ -1,0 +1,50 @@
+body {
+    background-image: url('../img/fondo.jpg');
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    background-repeat: no-repeat;
+    margin: 0;
+    font-family: 'Arial', sans-serif;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+}
+
+.logo {
+    position: absolute; 
+    top: 40px;          
+    left: 40px;         
+    width: 450px;       
+    height: auto;       
+    z-index: 10;        
+}
+
+.contenedor-botones {
+    display: flex;
+    flex-direction: row; 
+    justify-content: center;
+    align-items: center;
+    gap: 15px;
+    width: 100%;
+}
+
+.boton-nav {
+    text-decoration: none;
+    background-color: #1d11c5e6; 
+    color: white;
+    padding: 12px 25px;
+    border-radius: 30px;
+    font-weight: bold;
+    transition: 0.3s;
+    border: 2px solid transparent;
+}
+
+.boton-nav:hover {
+    background-color: white;
+    color: #1d11c5e6;
+    border: 2px solid #1d11c5e6;
+    transform: scale(1.05);
+}
